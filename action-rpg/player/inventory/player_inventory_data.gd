@@ -31,7 +31,8 @@ func update_key(delta : int) -> void:
 
 func update_arrow(delta : int) -> void:
 	var value_to_set := clampi(get_current_arrow_count() + delta, 0, current_arrow_max)
-	tools[GlobalConstants.TOOL_TYPES.BOW].set_quantity(value_to_set)
+	if tools.has(GlobalConstants.TOOL_TYPES.BOW):
+		tools[GlobalConstants.TOOL_TYPES.BOW].set_quantity(value_to_set)
 
 func equip_sword(new_sword : EquipData) -> void:
 	sword_equip = new_sword

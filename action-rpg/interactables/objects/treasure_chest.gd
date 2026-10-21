@@ -10,17 +10,21 @@ class_name TreasureChest extends Node2D
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var interact_area: Area2D = $Area2D
 
+var dialog_items: Array[DialogItem]
 var is_open : bool = false
 
 func _ready() -> void:
 	_update_texture()
 	
 	if Engine.is_editor_hint():
-		return
-		
+		return	
 	interact_area.area_entered.connect( _on_area_enter )	
 	interact_area.area_exited.connect( _on_area_exit )	
-	pass
+	
+	for c in get_children():
+		if c is DialogItem:
+			dialog_items.append(c)
+
 	
 func _set_item_data( value : ItemDropData ) -> void:
 	item_data = value
@@ -59,8 +63,9 @@ func _on_player_interact() -> void:
 	else:
 		printerr("No items in chest")
 		push_error("No items in chest. Chest name: ", name)
-	pass
-		
+	
+	if dialog_items.size() > 0:
+		call_deferred("show_dialog")
 
 func _update_texture() -> void:
 	if item_sprite == null:
@@ -68,7 +73,7 @@ func _update_texture() -> void:
 	if item_data:
 		item_sprite.texture = item_data.texture
 	elif equip_data:
-		item_sprite.texture = equip_data.texture
+		item_sprite.texture = equip_data.overworld_texture
 
 func toggle_highlight(value: bool) -> void:
 	if sprite.material == null:
@@ -77,3 +82,6 @@ func toggle_highlight(value: bool) -> void:
 	if value:
 		center_distance_cap = 1
 	sprite.material.set("shader_parameter/center_distance_cap", center_distance_cap)
+
+func show_dialog() -> void:
+	DialogSystem.show_dialog(dialog_items)

@@ -54,3 +54,17 @@ Ao menos um NPC com diálogo e escolhas. Sistema de interação está presente.
 
 ### Próxima sessão
 - Corrigir bugs de sprite e iniciar fase 8
+
+## Data: 20/10/2026
+
+### Objetivo da sessão
+- Corrigir bugs de sprite
+
+### O que foi feito
+- Bugs de sprite corrigidos
+
+### Problemas encontrados
+- n/a
+
+### Próxima sessão
+- Iniciar fase 8

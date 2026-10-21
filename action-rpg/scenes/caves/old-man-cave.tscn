@@ -48,3 +48,18 @@ npc_info = ExtResource("7_4dp4r")
 [node name="TreasureChest" parent="." instance=ExtResource("8_4dp4r")]
 position = Vector2(88, 40)
 equip_data = ExtResource("9_4chob")
+
+[node name="DialogText" type="Node2D" parent="TreasureChest"]
+position = Vector2(40, 16)
+script = ExtResource("6_ug4ul")
+text = "You got a wooden sword. 
+Nice."
+
+[node name="TreasureChest2" parent="." instance=ExtResource("8_4dp4r")]
+position = Vector2(168, 40)
+
+[node name="DialogText" type="Node2D" parent="TreasureChest2"]
+position = Vector2(-40, 16)
+script = ExtResource("6_ug4ul")
+text = "You got a wooden shield. 
+Nice."
