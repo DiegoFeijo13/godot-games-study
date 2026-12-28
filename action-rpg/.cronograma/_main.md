@@ -12,48 +12,20 @@
 | 4 | [IA dos inimigos](./fase4.md)             | 20/08/2026 | 07/09/2026|
 | 5 | [Loot e itens](./fase5.md)                | 07/09/2026 | 08/09/2026|
 | 6 | [Inventário e equipamentos](./fase6.md)   | 15/09/2026 | 28/09/2026|
-| 7 | [NPCs e diálogos](./fase7.md)             | 28/09/2026 | |
-| 8 | Quests                                    | | |
-| 9 | Save/Load                                 | | |
-|10 | Progressão                                | | |
-|11 | Boss                                      | | |
-|12 | Polimento                                 | | |
+| 7 | [NPCs e diálogos](./fase7.md)             | 28/09/2026 | 20/10/2026|
+| 8 | [Save/Load](./fase8.md)                   | 20/10/2026 | |
+| 9 | Boss                                      | | |
+|10 | Polimento                                 | | |
 
 
-# Fase 8 — Quests
-
-## Checklist
-- [ ] Aceitar missão
-- [ ] Progresso
-- [ ] Conclusão
-
----
-
-# Fase 9 — Save / Load
-
-- [ ] Salvar jogador
-- [ ] Inventário
-- [ ] Quests
-- [ ] Área atual
-
----
-
-# Fase 10 — Progressão
-
-- [ ] XP
-- [ ] Level
-- [ ] Atributos
-
----
-
-# Fase 11 — Boss
+# Fase 09 — Boss
 
 - [ ] Múltiplas fases
 - [ ] Recompensa
 
 ---
 
-# Fase 12 — Polimento
+# Fase 10 — Polimento
 
 - [ ] Sons
 - [ ] Partículas

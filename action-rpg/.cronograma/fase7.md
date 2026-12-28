@@ -6,7 +6,7 @@
 - [x] Interação
 - [x] Sistema de diálogo
 - [x] Escolhas simples
-- [ ] Interação com objetos
+- [x] Interação com objetos
 
 ## Critério
 Ao menos um NPC com diálogo e escolhas. Sistema de interação está presente.
