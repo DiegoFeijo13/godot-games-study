@@ -24,7 +24,7 @@ Inimigos, HP e dano (spec 002), tiro carregado, pontuação, rolagem.
 
 ## Suposições do agente (confirmar ou corrigir)
 - Resolução base: 640x360
-- Intervalo entre disparos: 0,15 s
+- Intervalo entre disparos: 0,25 s
 - Velocidade da nave e do projétil: ajustar jogando
 - Velocidades e intervalo expostos com @export
 - Arte provisória com formas simples
